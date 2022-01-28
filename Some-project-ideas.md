@@ -6,6 +6,7 @@ Since I'm not yet set on an idea, there's not yet anything to compare to. This i
 Using a mobile development library like flutter will allow for easy prototyping if I decide to go through that route  
 **What is the end product or goal?**  
 While a fully fledged app or product would be great, I think a prototype that shows off the main functionality of the project would be great
-2.  ![latex formula](https://github.com/eugrro/oss-repo-template/blob/master/images/formulae.png)
+2.  ![latex formula](https://github.com/eugrro/oss-repo-template/blob/master/images/formulae.png)  
+3.  ![latex matrix](https://github.com/eugrro/oss-repo-template/blob/master/images/latexMatrix.png)  
 
 
